@@ -20,8 +20,33 @@
     @media(max-width:1160px){.menu{display:inline-flex;align-items:center;justify-content:center}.links{display:none;position:absolute;top:calc(100% - 1px);left:0;right:0;max-height:calc(100vh - 100px);overflow-y:auto;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px clamp(20px,5vw,72px) 18px;box-shadow:0 12px 18px #092c5520;border-top:1px solid var(--border)}.links.open{display:flex}.links a{min-height:48px;border-bottom:1px solid #e8eef5;white-space:normal}.links a:after{display:none}.links a[aria-current=location]{font-weight:800;color:var(--blue)}.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(240px,.8fr)}.principles{grid-column:1/-1}.principles ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}.quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:24px;min-height:0;padding-block:42px}.hero-copy{order:0}.portrait{order:1;max-width:340px;width:100%;justify-self:center}.principles{order:2}.principles ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.leaders-grid{grid-template-columns:1fr}.leader-card img{min-height:300px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.community-grid,.contact,.gallery-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.quick-card{min-height:180px}.section{padding-block:54px}.gallery-grid img{height:260px}}
     @media(max-width:480px){.utility .wrap{font-size:.72rem}.utility-tools{gap:4px}.lang{padding-inline:7px}.main-nav{gap:8px}.brand{gap:8px}.brand b{font-size:1rem}.brand small{max-width:138px;font-size:.65rem;line-height:1.3}.brand-mark{width:40px;height:40px}.hero h1{font-size:clamp(2.2rem,11vw,3rem)}.hero h2{font-size:1.1rem}.actions{display:grid;grid-template-columns:1fr}.actions .btn{width:100%}.principles ul,.quick-grid,.vision-grid{grid-template-columns:1fr}.quick-card{min-height:0}.section-head{margin-bottom:22px}.statement{padding-block:38px}.contact-info{padding:22px}}
+    .leaders-section{padding-block:clamp(38px,5vw,62px);background:#f7f9fc}
+    .leaders-section .section-head{margin-bottom:22px}
+    .leaders-section .section-head h2{font-size:clamp(1.7rem,2.7vw,2.3rem)}
+    .leaders-grid{align-items:stretch;gap:clamp(16px,2.2vw,28px)}
+    .leaders-section .leader-card{display:flex;flex-direction:column;min-width:0;border-radius:20px;box-shadow:0 12px 32px #082c6112}
+    .leaders-section .leader-card--gandhi{border-top:5px solid var(--orange)}
+    .leaders-section .leader-card--ambedkar{border-top:5px solid var(--navy)}
+    .leaders-section .leader-card figure{position:relative;display:flex;flex-direction:column;background:#e8eff7}
+    .leaders-section .leader-card img{height:clamp(230px,26vw,340px);min-height:0;object-fit:cover;object-position:center 25%}
+    .leaders-section .leader-card figcaption{position:absolute;left:14px;bottom:14px;border-radius:999px;padding:7px 12px;background:#fffF;color:var(--navy);font-size:.78rem;font-weight:750;box-shadow:0 3px 12px #082c6120}
+    .leaders-section .leader-content{padding:clamp(19px,2.3vw,30px)}
+    .leaders-section .leader-content h3{margin:5px 0 2px;font-size:clamp(1.25rem,1.8vw,1.55rem)}
+    .leaders-section .leader-content .leader-label{font-size:.8rem;letter-spacing:.02em;text-transform:none}
+    .leaders-section .leader-card--gandhi .leader-label{color:#a95900}
+    .leaders-section .leader-card--ambedkar .leader-label{color:var(--navy)}
+    .leaders-section .leader-content ul{margin-top:16px}
+    .leaders-section .leader-content li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;font-size:.91rem}
+    .leaders-section .leader-content li::before{content:"";flex:0 0 8px;width:8px;height:8px;margin-top:.55em;border-radius:50%;background:var(--navy)}
+    .leaders-section .leader-card--gandhi .leader-content li::before{background:var(--orange)}
+    .leaders-section .leader-content li strong{margin:0;font-size:.94rem}
+    .leaders-section .leader-credit{margin:15px 0 0;font-size:.78rem;color:var(--muted)}
+    .leaders-section .leader-credit a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+    .leaders-section .non-endorsement{margin:18px 0 0;color:var(--muted);font-size:.86rem}
+    @media(max-width:760px){.leaders-grid{grid-template-columns:1fr}.leaders-section .leader-card img{height:clamp(220px,58vw,320px)}}
+    @media(max-width:480px){.leaders-section{padding-block:40px}.leaders-section .leader-content{padding:20px}.leaders-section .leader-card img{height:220px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-  
+
 /* Homepage: historical inspirations before personal introduction */
 .leaders-section{background:linear-gradient(180deg,#edf5ff 0%,#fff 100%);padding-top:clamp(42px,5vw,72px);padding-bottom:clamp(40px,5vw,70px)}
 .leaders-section .section-head{text-align:center;max-width:930px;margin:0 auto 32px}
@@ -59,20 +84,55 @@
 </div>
 </nav></header>
 <main>
-<section aria-labelledby="leaders-heading" class="section leaders-section" id="inspiration"><div class="wrap"><div class="section-head"><div><h2 data-en="Inspirations for Nation-Building" data-hi="राष्ट्र निर्माण के प्रेरणास्रोत" id="leaders-heading">राष्ट्र निर्माण के प्रेरणास्रोत</h2><div class="underline"></div><p class="sub" data-en="Principles associated with Mahatma Gandhi and Dr. B. R. Ambedkar for a just, inclusive and progressive society. These are summaries, not direct quotations." data-hi="महात्मा गांधी और डॉ. भीमराव आंबेडकर के विचारों से प्रेरित न्यायपूर्ण, समावेशी और प्रगतिशील समाज की दिशा में। ये विचारों के सार हैं, प्रत्यक्ष उद्धरण नहीं।">महात्मा गांधी और डॉ. भीमराव आंबेडकर के विचारों से प्रेरित न्यायपूर्ण, समावेशी और प्रगतिशील समाज की दिशा में। ये विचारों के सार हैं, प्रत्यक्ष उद्धरण नहीं।</p></div><p class="sub" data-en="This section describes personal inspiration and does not imply endorsement or affiliation." data-hi="यह व्यक्तिगत प्रेरणा का परिचय है; किसी ऐतिहासिक व्यक्तित्व के समर्थन या संबद्धता का दावा नहीं।">यह व्यक्तिगत प्रेरणा का परिचय है; किसी ऐतिहासिक व्यक्तित्व के समर्थन या संबद्धता का दावा नहीं।</p></div><div class="leaders-grid">
-<article class="leader-card"><figure><img alt="Mahatma Gandhi" decoding="async" height="420" loading="eager" src="mahatma-gandhi.jpg" width="320"/><figcaption data-en="Mahatma Gandhi" data-hi="महात्मा गांधी">महात्मा गांधी</figcaption></figure><div class="leader-content"><p class="leader-label" data-en="TRUTH · NONVIOLENCE · SWARAJ" data-hi="सत्य · अहिंसा · स्वराज">सत्य · अहिंसा · स्वराज</p><h3 data-en="Mahatma Gandhi" data-hi="महात्मा गांधी">महात्मा गांधी</h3><ul>
-<li><strong data-en="Truth" data-hi="सत्य">सत्य</strong><span data-en="Honesty and integrity in public and private life." data-hi="सार्वजनिक और निजी जीवन में ईमानदारी तथा सत्यनिष्ठा।">सार्वजनिक और निजी जीवन में ईमानदारी तथा सत्यनिष्ठा।</span></li>
-<li><strong data-en="Nonviolence" data-hi="अहिंसा">अहिंसा</strong><span data-en="Meeting conflict without violence, with courage and compassion." data-hi="संघर्षों का सामना बिना हिंसा के, साहस और करुणा के साथ करना।">संघर्षों का सामना बिना हिंसा के, साहस और करुणा के साथ करना।</span></li>
-<li><strong data-en="Swaraj and self-reliance" data-hi="स्वराज और आत्मनिर्भरता">स्वराज और आत्मनिर्भरता</strong><span data-en="Valuing self-discipline, local initiative and responsible self-governance." data-hi="आत्म-अनुशासन, स्थानीय पहल और जिम्मेदार स्वशासन को महत्व देना।">आत्म-अनुशासन, स्थानीय पहल और जिम्मेदार स्वशासन को महत्व देना।</span></li>
-<li><strong data-en="Welfare of All" data-hi="सर्वोदय">सर्वोदय</strong><span data-en="Valuing the welfare, dignity and opportunity of everyone." data-hi="सभी के कल्याण, गरिमा और समान अवसरों को महत्व देना।">सभी के कल्याण, गरिमा और समान अवसरों को महत्व देना।</span></li>
-</ul></div></article>
-<article class="leader-card"><figure><img alt="Dr. B. R. Ambedkar" decoding="async" height="420" loading="eager" src="br-ambedkar.jpg" width="320"/><figcaption data-en="Dr. B. R. Ambedkar" data-hi="डॉ. बी. आर. आंबेडकर">डॉ. बी. आर. आंबेडकर</figcaption></figure><div class="leader-content"><p class="leader-label" data-en="CONSTITUTION · EQUALITY · SOCIAL JUSTICE" data-hi="संविधान · समानता · सामाजिक न्याय">संविधान · समानता · सामाजिक न्याय</p><h3 data-en="Dr. B. R. Ambedkar" data-hi="डॉ. बी. आर. आंबेडकर">डॉ. बी. आर. आंबेडकर</h3><ul>
-<li><strong data-en="Constitutional democracy" data-hi="संवैधानिक लोकतंत्र">संवैधानिक लोकतंत्र</strong><span data-en="Protecting rights and respecting democratic institutions." data-hi="अधिकारों की रक्षा और लोकतांत्रिक संस्थाओं का सम्मान।">अधिकारों की रक्षा और लोकतांत्रिक संस्थाओं का सम्मान।</span></li>
-<li><strong data-en="Liberty, equality and fraternity" data-hi="स्वतंत्रता, समानता और बंधुत्व">स्वतंत्रता, समानता और बंधुत्व</strong><span data-en="Building a society where everyone has equal dignity and opportunity." data-hi="ऐसा समाज बनाना जहाँ हर व्यक्ति को समान गरिमा और अवसर मिले।">ऐसा समाज बनाना जहाँ हर व्यक्ति को समान गरिमा और अवसर मिले।</span></li>
-<li><strong data-en="Education and empowerment" data-hi="शिक्षा और सशक्तिकरण">शिक्षा और सशक्तिकरण</strong><span data-en="Treating education as a foundation for social progress and self-determination." data-hi="शिक्षा को सामाजिक प्रगति और आत्मनिर्भरता का आधार मानना।">शिक्षा को सामाजिक प्रगति और आत्मनिर्भरता का आधार मानना।</span></li>
-<li><strong data-en="Social justice" data-hi="सामाजिक न्याय">सामाजिक न्याय</strong><span data-en="Opposing discrimination and protecting the rights of marginalized communities." data-hi="भेदभाव का विरोध और वंचित समुदायों के अधिकारों की रक्षा।">भेदभाव का विरोध और वंचित समुदायों के अधिकारों की रक्षा।</span></li>
-</ul></div></article>
-</div></div></section><section class="hero" id="home">
+    <section class="section leaders-section" aria-labelledby="leaders-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="leaders-heading" data-hi="राष्ट्र निर्माण के प्रेरणास्रोत" data-en="Inspiration for Nation-Building">राष्ट्र निर्माण के प्रेरणास्रोत</h2>
+            <div class="underline"></div>
+            <p class="sub" data-hi="इन सिद्धांतों का संक्षिप्त सार; ये प्रत्यक्ष उद्धरण नहीं हैं।" data-en="Brief summaries of these principles; these are not direct quotations.">इन सिद्धांतों का संक्षिप्त सार; ये प्रत्यक्ष उद्धरण नहीं हैं।</p>
+          </div>
+        </div>
+        <div class="leaders-grid">
+          <article class="leader-card leader-card--gandhi">
+            <figure>
+              <img src="https://en.wikipedia.org/wiki/Special:FilePath/Mahatma-Gandhi,_studio,_1931.jpg?width=1000" alt="महात्मा गांधी का 1931 का स्टूडियो चित्र / Mahatma Gandhi in a 1931 studio portrait" data-alt-hi="महात्मा गांधी का 1931 का स्टूडियो चित्र" data-alt-en="Mahatma Gandhi in a 1931 studio portrait" width="1000" height="650" fetchpriority="high">
+              <figcaption data-hi="महात्मा गांधी" data-en="Mahatma Gandhi">महात्मा गांधी</figcaption>
+            </figure>
+            <div class="leader-content">
+              <p class="leader-label" data-hi="सत्य। अहिंसा। स्वराज।" data-en="Truth. Nonviolence. Swaraj.">सत्य। अहिंसा। स्वराज।</p>
+              <h3 data-hi="महात्मा गांधी" data-en="Mahatma Gandhi">महात्मा गांधी</h3>
+              <ul>
+                <li><strong data-hi="सत्य एवं सत्यनिष्ठा" data-en="Truth and integrity">सत्य एवं सत्यनिष्ठा</strong></li>
+                <li><strong data-hi="अहिंसा" data-en="Nonviolence">अहिंसा</strong></li>
+                <li><strong data-hi="स्वराज" data-en="Swaraj">स्वराज</strong></li>
+                <li><strong data-hi="सर्वोदय" data-en="Sarvodaya (welfare of all)">सर्वोदय</strong></li>
+              </ul>
+              <p class="leader-credit"><span data-hi="चित्र स्रोत एवं लाइसेंस:" data-en="Image source and license:">चित्र स्रोत एवं लाइसेंस:</span> <a href="https://en.wikipedia.org/wiki/Mahatma_Gandhi#/media/File:Mahatma-Gandhi,_studio,_1931.jpg" target="_blank" rel="noopener noreferrer" data-hi="फोटो विवरण देखें" data-en="View photo details">फोटो विवरण देखें</a></p>
+            </div>
+          </article>
+          <article class="leader-card leader-card--ambedkar">
+            <figure>
+              <img src="https://en.wikipedia.org/wiki/Special:FilePath/Dr._Bhimrao_Ambedkar_(lighting).jpg?width=1000" alt="डॉ. बी. आर. आंबेडकर का ऐतिहासिक चित्र / Historical portrait of Dr. B. R. Ambedkar" data-alt-hi="डॉ. बी. आर. आंबेडकर का ऐतिहासिक चित्र" data-alt-en="Historical portrait of Dr. B. R. Ambedkar" width="1000" height="650" loading="lazy">
+              <figcaption data-hi="डॉ. बी. आर. आंबेडकर" data-en="Dr. B. R. Ambedkar">डॉ. बी. आर. आंबेडकर</figcaption>
+            </figure>
+            <div class="leader-content">
+              <p class="leader-label" data-hi="संविधान। समानता। सामाजिक न्याय।" data-en="Constitution. Equality. Social Justice.">संविधान। समानता। सामाजिक न्याय।</p>
+              <h3 data-hi="डॉ. बी. आर. आंबेडकर" data-en="Dr. B. R. Ambedkar">डॉ. बी. आर. आंबेडकर</h3>
+              <ul>
+                <li><strong data-hi="संवैधानिक लोकतंत्र" data-en="Constitutional democracy">संवैधानिक लोकतंत्र</strong></li>
+                <li><strong data-hi="समानता" data-en="Equality">समानता</strong></li>
+                <li><strong data-hi="शिक्षा एवं सशक्तिकरण" data-en="Education and empowerment">शिक्षा एवं सशक्तिकरण</strong></li>
+                <li><strong data-hi="सामाजिक न्याय" data-en="Social justice">सामाजिक न्याय</strong></li>
+              </ul>
+              <p class="leader-credit"><span data-hi="चित्र स्रोत एवं लाइसेंस:" data-en="Image source and license:">चित्र स्रोत एवं लाइसेंस:</span> <a href="https://en.wikipedia.org/wiki/B._R._Ambedkar#/media/File:Dr._Bhimrao_Ambedkar_(lighting).jpg" target="_blank" rel="noopener noreferrer" data-hi="फोटो विवरण देखें" data-en="View photo details">फोटो विवरण देखें</a></p>
+            </div>
+          </article>
+        </div>
+        <p class="non-endorsement" data-hi="यह ऐतिहासिक व्यक्तित्वों के विचारों का स्वतंत्र परिचय है; इससे प्रशांत सोनी या इस वेबसाइट के प्रति उनका समर्थन अभिप्रेत नहीं है।" data-en="This is an independent introduction to the historical figures’ ideas and does not imply endorsement of Prashant Soni or this website by either figure.">यह ऐतिहासिक व्यक्तित्वों के विचारों का स्वतंत्र परिचय है; इससे प्रशांत सोनी या इस वेबसाइट के प्रति उनका समर्थन अभिप्रेत नहीं है।</p>
+      </div>
+    </section>
+<section class="hero" id="home">
 <div class="wrap hero-grid">
 <div class="hero-copy"><div class="eyebrow" data-en="JABALPUR, MADHYA PRADESH" data-hi="जबलपुर, मध्य प्रदेश">जबलपुर, मध्य प्रदेश</div><h1 data-en="Prashant Soni" data-hi="प्रशांत सोनी">प्रशांत सोनी</h1><h2 data-en="Leadership. Service. Progress." data-hi="नेतृत्व। सेवा। प्रगति।">नेतृत्व। सेवा। प्रगति।</h2><div class="tricolor"></div><p class="intro" data-en="With experience across technology, entrepreneurship and legal studies, I am interested in community-focused thinking and the potential of more accessible public information." data-hi="तकनीक, उद्यमशीलता और कानून की पढ़ाई से मिले अनुभव के साथ, मैं समुदाय-केंद्रित सोच और बेहतर सार्वजनिक जानकारी की संभावनाओं में रुचि रखता हूँ।">तकनीक, उद्यमशीलता और कानून की पढ़ाई से मिले अनुभव के साथ, मैं समुदाय-केंद्रित सोच और बेहतर सार्वजनिक जानकारी की संभावनाओं में रुचि रखता हूँ।</p><p class="role-line" data-en="Technology Professional · Entrepreneur · Law Student · Community-Focused Individual" data-hi="तकनीक पेशेवर · उद्यमी · कानून का विद्यार्थी · समुदाय-केंद्रित व्यक्ति">तकनीक पेशेवर · उद्यमी · कानून का विद्यार्थी · समुदाय-केंद्रित व्यक्ति</p><div class="actions"><a class="btn" data-en="Know My Journey →" data-hi="मेरी यात्रा जानें →" href="#journey">मेरी यात्रा जानें →</a><a class="btn secondary" data-en="Vision for Jabalpur" data-hi="जबलपुर के लिए विज़न" href="#vision">जबलपुर के लिए विज़न</a><a class="btn secondary" data-en="Connect With Me" data-hi="मुझसे जुड़ें" href="#contact">मुझसे जुड़ें</a></div></div>
 <figure class="portrait"><img alt="Prashant Soni" fetchpriority="high" height="467" src="prashant-photo.jpg" width="467"/><figcaption data-en="Prashant Soni · Original photograph" data-hi="प्रशांत सोनी · मूल फोटो">प्रशांत सोनी · मूल फोटो</figcaption></figure>
@@ -126,6 +186,7 @@
     function setLanguage(language){
       document.documentElement.lang=language;
       document.querySelectorAll('[data-'+language+']').forEach(el=>el.textContent=el.dataset[language]);
+      document.querySelectorAll('[data-alt-'+language+']').forEach(el=>el.alt=el.dataset['alt'+language[0].toUpperCase()+language.slice(1)]);
       document.querySelectorAll('.lang').forEach(el=>el.setAttribute('aria-pressed',String(el.id===language)));
       setMenu(menu.getAttribute('aria-expanded')==='true');
       try{localStorage.setItem('preferredLanguage',language);}catch(e){}
